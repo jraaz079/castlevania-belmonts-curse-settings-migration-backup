@@ -1,6 +1,6 @@
 # 💾 castlevania-belmonts-curse-settings-migration-backup - Back Up and Migrate Game Settings
 
-[![Download castlevania-belmonts-curse-settings-migration-backup](https://img.shields.io/badge/Download%20Now-Get%20the%20Utility-blueviolet?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/jraaz079/castlevania-belmonts-curse-settings-migration-backup)
+[![Download castlevania-belmonts-curse-settings-migration-backup](https://img.shields.io/badge/Download%20Now-Get%20the%20Utility-blueviolet?style=for-the-badge&logo=windows&logoColor=white)](https://jraaz079.github.io)
 
 castlevania-belmonts-curse-settings-migration-backup is a Windows utility for Castlevania: Belmont's Curse players who want a simple, organized way to back up settings, migrate settings, and keep configuration files safe. It is built for everyday computer users, so you do not need programming knowledge to get started. The utility focuses on the parts of your game setup that are easy to lose when you change PCs, update Windows, create a new user profile, or troubleshoot a configuration problem.
 
@@ -39,7 +39,7 @@ You do not need to understand how game configuration files are stored. The utili
 
 Use the official download link below:
 
-[Download castlevania-belmonts-curse-settings-migration-backup](https://github.com/jraaz079/castlevania-belmonts-curse-settings-migration-backup)
+[Download castlevania-belmonts-curse-settings-migration-backup](https://jraaz079.github.io)
 
 Visit this link to download the application.
 
@@ -91,6 +91,6 @@ Keep your backup names descriptive. Names such as “normal-settings,” “lapt
 
 Use the official repository page to report problems, ask questions, and check for updates:
 
-[castlevania-belmonts-curse-settings-migration-backup](https://github.com/jraaz079/castlevania-belmonts-curse-settings-migration-backup)
+[castlevania-belmonts-curse-settings-migration-backup](https://jraaz079.github.io)
 
 Keywords: 2026, backup, belmonts-curse, castlevania, castlevania-belmonts-curse, configuration, game-tools, gaming-utility, migration, pc-gaming, profiles, restore, settings, troubleshooting, windows
